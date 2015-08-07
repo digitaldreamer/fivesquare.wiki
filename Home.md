@@ -1,5 +1,3 @@
-Helpful links
-
 Pyramid
 * http://docs.pylonsproject.org/en/latest/index.html
 * http://docs.pylonsproject.org/projects/pyramid//en/latest/api/events.html
