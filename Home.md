@@ -15,3 +15,6 @@ HTTP Status Codes
 Security
 * https://github.com/pyca/bcrypt/
 * https://github.com/jpadilla/pyjwt
+
+Python
+* https://nose.readthedocs.org/en/latest/
