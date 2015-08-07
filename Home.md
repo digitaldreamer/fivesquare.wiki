@@ -1,19 +1,19 @@
 Helpful links
 
 Pyramid
-http://docs.pylonsproject.org/en/latest/index.html
-http://docs.pylonsproject.org/projects/pyramid//en/latest/api/events.html
-http://pyramid-cookbook.readthedocs.org/en/latest/deployment/heroku.html
+* http://docs.pylonsproject.org/en/latest/index.html
+* http://docs.pylonsproject.org/projects/pyramid//en/latest/api/events.html
+* http://pyramid-cookbook.readthedocs.org/en/latest/deployment/heroku.html
 
 RESTful Helpers
-http://www.python-requests.org/en/latest/
-http://cornice.readthedocs.org/en/latest/index.html
-http://docs.pylonsproject.org/projects/colander/en/latest/index.html
-http://sphinx-doc.org/latest/contents.html
+* http://www.python-requests.org/en/latest/
+* http://cornice.readthedocs.org/en/latest/index.html
+* http://docs.pylonsproject.org/projects/colander/en/latest/index.html
+* http://sphinx-doc.org/latest/contents.html
 
 HTTP Status Codes
-http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
+* http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
 
 Security
-https://github.com/pyca/bcrypt/
-https://github.com/jpadilla/pyjwt
+* https://github.com/pyca/bcrypt/
+* https://github.com/jpadilla/pyjwt
