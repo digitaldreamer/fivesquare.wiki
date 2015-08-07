@@ -7,7 +7,6 @@ RESTful Helpers
 * http://www.python-requests.org/en/latest/
 * http://cornice.readthedocs.org/en/latest/index.html
 * http://docs.pylonsproject.org/projects/colander/en/latest/index.html
-* http://sphinx-doc.org/latest/contents.html
 
 HTTP Status Codes
 * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
@@ -18,3 +17,5 @@ Security
 
 Python
 * https://nose.readthedocs.org/en/latest/
+* http://sphinx-doc.org/latest/contents.html
+* https://github.com/snide/sphinx_rtd_theme
