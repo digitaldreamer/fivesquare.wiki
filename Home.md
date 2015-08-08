@@ -19,3 +19,6 @@ Python
 * https://nose.readthedocs.org/en/latest/
 * http://sphinx-doc.org/latest/contents.html
 * https://github.com/snide/sphinx_rtd_theme
+
+Mongo
+* http://specialmoves.com/research-and-development/articles/mongodb-shows-the-way.html
