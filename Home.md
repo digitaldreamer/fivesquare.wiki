@@ -24,4 +24,5 @@ Python
 * https://github.com/snide/sphinx_rtd_theme
 
 Mongo
+* http://api.mongodb.org/python/1.7/examples/geo.html
 * http://specialmoves.com/research-and-development/articles/mongodb-shows-the-way.html
