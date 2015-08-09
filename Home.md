@@ -8,6 +8,9 @@ RESTful Helpers
 * http://cornice.readthedocs.org/en/latest/index.html
 * http://docs.pylonsproject.org/projects/colander/en/latest/index.html
 
+Google
+* https://developers.google.com/maps/documentation/geocoding/intro
+
 HTTP Status Codes
 * http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
 
