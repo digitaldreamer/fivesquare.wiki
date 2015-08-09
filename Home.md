@@ -1,6 +1,6 @@
 Pyramid
 * http://docs.pylonsproject.org/en/latest/index.html
-* http://docs.pylonsproject.org/projects/pyramid//en/latest/api/events.html
+* http://docs.pylonsproject.org/projects/pyramid//en/latest/narr/events.html
 * http://pyramid-cookbook.readthedocs.org/en/latest/deployment/heroku.html
 
 RESTful Helpers
