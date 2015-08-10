@@ -9,6 +9,7 @@ RESTful Helpers
 * http://docs.pylonsproject.org/projects/colander/en/latest/index.html
 
 Google
+* http://gmaps-samples.googlecode.com/svn/trunk/geocoder/singlegeocode.html
 * https://developers.google.com/maps/documentation/geocoding/intro
 
 HTTP Status Codes
